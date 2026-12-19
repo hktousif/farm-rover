@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Farm Rover · an electric row-crop robot, designed with AI</title>
+<meta name="description" content="A battery-electric field robot that straddles crop rows: weeding today, self-driving, precision weeding and precision spraying next. A concept design made by a software engineer with AI as co-engineer.">
+<meta property="og:title" content="Farm Rover: an electric row-crop robot, designed with AI">
+<meta property="og:description" content="4-wheel drive, 90° steering, Category 0 hitch, 91 design checks. Explore it in 3D and watch it assemble part by part.">
+<meta property="og:image" content="https://hktousif.github.io/farm-rover/img/hero.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚜</text></svg>">
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+<style>
+:root{--ink:#1f2a24;--mute:#5c6b62;--line:#dfe6e0;--bg:#f7f8f4;--card:#fff;--green:#2f7d4a;--green2:#e7f2ea;--soil:#8a6a4f;--yellow:#e6b534;--dark:#1e2622}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--green)}
+img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+nav.top{position:sticky;top:0;z-index:10;background:rgba(247,248,244,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;align-items:center;gap:22px;height:58px}
+nav.top .logo{font-weight:800;color:var(--ink);text-decoration:none;font-size:18px;margin-right:auto}
+nav.top .logo span{color:var(--green)}
+nav.top a.l{color:var(--mute);text-decoration:none;font-size:15px}
+nav.top a.l:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:10px;font-weight:600;text-decoration:none;border:1px solid var(--line);background:#fff;color:var(--ink)}
+.btn.pri{background:var(--green);border-color:var(--green);color:#fff}
+.btn.pri:hover{background:#276a3e}
+.btn.sm{padding:7px 13px;font-size:14px}
+header.hero{padding:56px 0 30px}
+.hero h1{font-size:clamp(34px,5vw,56px);line-height:1.08;margin:12px 0 16px;letter-spacing:-.02em}
+.hero p.lead{font-size:20px;color:var(--mute);max-width:720px;margin:0 0 24px}
+.badge{display:inline-block;padding:4px 11px;border-radius:999px;background:#fff4d6;color:#7a5a00;font-size:13px;font-weight:600;border:1px solid #f0dc9c}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.heroimg{margin-top:34px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 18px 50px rgba(30,40,35,.12)}
+section{padding:56px 0;border-top:1px solid var(--line)}
+section h2{font-size:30px;margin:0 0 8px;letter-spacing:-.01em}
+section p.sub{color:var(--mute);margin:0 0 28px;max-width:760px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.stat b{display:block;font-size:24px;line-height:1.2}
+.stat span{color:var(--mute);font-size:14px}
+model-viewer{width:100%;height:560px;background:linear-gradient(#eef1ec,#dfe5dc);border-radius:16px;border:1px solid var(--line)}
+.mvnote{color:var(--mute);font-size:14px;margin-top:10px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card .ic{font-size:26px}
+.card h3{margin:8px 0 6px;font-size:18px}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.card.hl{border-color:#bcdcc6;background:linear-gradient(#fff,#f2f9f4)}
+.stages{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:26px;counter-reset:s}
+.stage{padding:18px 18px 18px 0;border-top:4px solid var(--green2);position:relative}
+.stage::before{content:"";position:absolute;top:-9px;left:0;width:14px;height:14px;border-radius:50%;background:var(--green)}
+.stage b{display:block;margin-top:6px}
+.stage span{color:var(--mute);font-size:14px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.gallery figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.gallery figcaption{padding:9px 12px;font-size:14px;color:var(--mute)}
+table.t{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:15px}
+table.t th,table.t td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.t th{background:#f1f4ef;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}
+table.t tr:last-child td{border-bottom:0}
+.evo{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.evo figure{margin:0}
+.evo img{border-radius:12px;border:1px solid var(--line);aspect-ratio:14/9;object-fit:cover}
+.evo figcaption b{display:block;margin-top:8px}
+.evo figcaption{font-size:14px;color:var(--mute)}
+.guide{display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:center;background:var(--dark);color:#e8efe9;border-radius:18px;padding:34px}
+.guide h2{color:#fff}
+.guide p{color:#b9c6bd}
+.guide img{border-radius:12px}
+ul.clean{padding-left:20px;margin:0}
+ul.clean li{margin:6px 0}
+.warn{background:#fff8e6;border:1px solid #f0dc9c;border-radius:12px;padding:14px 16px;font-size:15px}
+footer{padding:36px 0 50px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+@media (max-width:860px){
+  nav.top a.l{display:none}
+  .two,.guide{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .cards,.gallery,.evo{grid-template-columns:1fr 1fr}
+  .stages{grid-template-columns:1fr 1fr}
+  model-viewer{height:400px}
+}
+@media (max-width:540px){.cards,.gallery,.evo,.stages{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav class="top"><div class="wrap">
+  <a class="logo" href="#">Farm <span>Rover</span></a>
+  <a class="l" href="#model">3D model</a>
+  <a class="l" href="#ideas">What it could do</a>
+  <a class="l" href="#how">How it was made</a>
+  <a class="l" href="#status">Status</a>
+  <a class="btn sm" href="https://github.com/hktousif/farm-rover" target="_blank" rel="noopener">GitHub</a>
+  <a class="btn sm pri" href="guide/">Build guide</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <span class="badge">Concept design · not built or tested</span>
+  <h1>An electric farm robot for small row-crop farms</h1>
+  <p class="lead">Farm Rover straddles crop rows with its wheels in the gaps, carries tools on a standard tractor hitch, and is laid out from day one for AI to drive it. Designed by a software engineer, with AI as co-engineer.</p>
+  <div class="cta">
+    <a class="btn pri" href="guide/">▶ Watch it assemble, part by part</a>
+    <a class="btn" href="#model">Turn it in 3D</a>
+    <a class="btn" href="https://github.com/hktousif/farm-rover" target="_blank" rel="noopener">View on GitHub</a>
+  </div>
+  <div class="heroimg"><img src="img/hero.jpg" alt="Farm Rover V3 weeding groundnut rows with a 5-line weeder on its rear hitch" width="1400" height="900"></div>
+</div></header>
+
+<section id="problem"><div class="wrap two">
+  <div>
+    <h2>The problem</h2>
+    <p>On small farms, weeding row crops like groundnut is still done by hand or with bullocks. It has to happen in a short window after sowing, and labour is getting harder to find.</p>
+    <p>Tractors can't help: their tyres don't fit between rows 30 cm apart. The field robots on the market are mostly built for other crops, other row widths and other budgets.</p>
+  </div>
+  <div>
+    <h2>The idea</h2>
+    <p>A 455 kg battery-electric platform with 4-wheel drive that <b>straddles the crop</b>, weeding 5 groundnut rows per pass. Its track adjusts from 0.9 to 1.5 m for rows of 30 to 90 cm, so one machine serves several crops.</p>
+    <p>Tools fit a <b>Category 0 three-point hitch</b>, the garden-tractor standard, plus a drawbar, a mid-mount toolbar and a top rack.</p>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Key figures</h2>
+  <p class="sub">Calculated on the model. Masses, soil draft and grip are estimates until tested.</p>
+  <div class="stats">
+    <div class="stat"><b>4 × 660 W</b><span>brushless drive, one motor per wheel, 75:1, 138 Nm each</span></div>
+    <div class="stat"><b>90°</b><span>front-wheel steering each way: U-turn straight into the next pass</span></div>
+    <div class="stat"><b>0.9–1.5 m</b><span>adjustable track; 44 cm crop clearance under the motors</span></div>
+    <div class="stat"><b>≈ 160 kgf</b><span>pull before the tyres slip; a pair of bullocks gives 70–100 kgf</span></div>
+    <div class="stat"><b>2.6 h</b><span>weeding per charge from a 51.2 V 100 Ah LiFePO4 pack (est.)</span></div>
+    <div class="stat"><b>6 kN</b><span>self-locking lift on a Category 0 three-point hitch</span></div>
+    <div class="stat"><b>91 / 91</b><span>design checks pass, at every track setting</span></div>
+    <div class="stat"><b>₹2.8–4.9 lakh</b><span>estimated cost of parts and workshop work</span></div>
+  </div>
+</div></section>
+
+<section id="model"><div class="wrap">
+  <h2>Turn it in 3D</h2>
+  <p class="sub">The full rover with its weeder: 823 objects, down to the bolts, bearings, chains and welds. Drag to turn, scroll or pinch to zoom.</p>
+  <model-viewer src="model/farm_rover_v3.glb" alt="3D model of Farm Rover V3" camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="1500" rotation-per-second="12deg" shadow-intensity="0.9" exposure="1.05" environment-image="neutral" camera-orbit="-35deg 70deg auto" interaction-prompt="auto" loading="lazy">
+  </model-viewer>
+  <p class="mvnote">Want every part explained? The <a href="guide/">interactive build guide</a> names each of the 259 part files, shows how it joins, and plays the assembly move by move. Download the model: <a href="https://github.com/hktousif/farm-rover/tree/main/model">GLB, Blender and STEP</a>.</p>
+</div></section>
+
+<section id="ideas"><div class="wrap">
+  <h2>What it could do</h2>
+  <p class="sub">The rover is a platform, not a single-purpose weeder. The hardware for these ideas is already in the design: wheel speed feedback, steering angle sensors, a mast for GPS and a row camera, a mid-mount toolbar in the camera's view, and switched 48 V and 12 V implement sockets. The software is the next step.</p>
+  <div class="cards">
+    <div class="card hl"><div class="ic">🤖</div><h3>AI-controlled self-driving</h3><p>From remote control to camera row-following to supervised field autonomy, with the radio kept as an independent stop at every stage.</p></div>
+    <div class="card hl"><div class="ic">🌱</div><h3>Precision weeding</h3><p>A vision model tells crop from weed and steers the tools close to each plant. Electronic draft control lifts the sweeps when the soil gets hard.</p></div>
+    <div class="card hl"><div class="ic">💧</div><h3>Spraying</h3><p>A tank on the 100 kg top rack, a boom on the hitch, the pump on the implement socket. A steady speed gives an even dose that hand spraying can't match.</p></div>
+    <div class="card hl"><div class="ic">🎯</div><h3>Precision spraying</h3><p>Open only the nozzles above the weeds or diseased leaves the camera finds, instead of spraying the whole field. Less chemical, and no operator in the spray.</p></div>
+    <div class="card"><div class="ic">📊</div><h3>Field data</h3><p>Plant counts after sowing, early disease spotting, and a soil hardness map from motor current and wheel slip, logged on every pass.</p></div>
+    <div class="card"><div class="ic">☀️</div><h3>More jobs, more crops</h3><p>Sowing, ridging and carrying on the same hitch; a solar roof for extra hours; maize, cotton, chilli, onion and pulses by changing the track.</p></div>
+  </div>
+  <div class="stages">
+    <div class="stage"><span>Stage 1</span><b>Manual</b><span>Driven with a hobby radio, like an RC car</span></div>
+    <div class="stage"><span>Stage 2</span><b>Assisted</b><span>Cruise, heading hold, one-flick automatic U-turn</span></div>
+    <div class="stage"><span>Stage 3</span><b>Camera steering</b><span>Follows the crop rows; a person supervises</span></div>
+    <div class="stage"><span>Stage 4</span><b>Supervised autonomy</b><span>Works a whole field with RTK GPS boundaries</span></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="guide">
+    <div>
+      <h2>The interactive build guide</h2>
+      <p>Every one of the 259 part files: what it is, what it does, how it is made or bought, how it is joined, and which design checks prove it. Then watch the rover go together in 228 moves: each part flies in along its real path onto the part it joins.</p>
+      <p><a class="btn pri" href="guide/">Open the build guide</a> &nbsp; <a class="btn" href="guide/#build">Jump to the animation</a></p>
+    </div>
+    <img src="img/front_quarter.jpg" alt="Farm Rover V3 front quarter view on soil">
+  </div>
+</div></section>
+
+<section id="inside"><div class="wrap">
+  <h2>Look inside</h2>
+  <p class="sub">Four identical bolt-on corner units carry all the loads and drive. The motor, gearbox and brake sit 44 cm up, above the crop and the mud.</p>
+  <div class="gallery">
+    <figure><img src="img/corner_unit.jpg" alt="Corner unit" loading="lazy"><figcaption>One of the 4 identical corner units</figcaption></figure>
+    <figure><img src="img/corner_section.jpg" alt="Section through the hub" loading="lazy"><figcaption>Section: hub bearings, spindle, chain drive</figcaption></figure>
+    <figure><img src="img/steering.jpg" alt="Steering head" loading="lazy"><figcaption>Steering head on taper bearings</figcaption></figure>
+    <figure><img src="img/hitch.jpg" alt="Three-point hitch with weeder" loading="lazy"><figcaption>Category 0 hitch and 5-line weeder</figcaption></figure>
+    <figure><img src="img/power_box.jpg" alt="Power box" loading="lazy"><figcaption>Battery and fan-cooled power box</figcaption></figure>
+    <figure><img src="img/top.jpg" alt="Top view" loading="lazy"><figcaption>Top view over 30 cm groundnut rows</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <h2>How it was made: a software engineer, with AI as co-engineer</h2>
+  <p class="sub">The human set the goal, the constraints and every major decision, and reviewed the design part by part. The AI (<a href="https://claude.ai" target="_blank" rel="noopener">Claude</a> by Anthropic) researched, calculated, and wrote the scripts that generate the 3D model, the checks and a 259-part Solid Edge CAD assembly.</p>
+  <div class="two">
+    <div>
+      <h3 style="margin-top:0">The pipeline</h3>
+      <ul class="clean">
+        <li><b>Parametric 3D model</b> in Blender, generated by Python from named sizes</li>
+        <li><b>91 automated design checks</b>: grip, torque, battery, strength, bearings, clearances</li>
+        <li><b>A joint audit</b> of every pair of parts, and a <b>plate finite-element solver</b> checked against textbook results</li>
+        <li><b>A Solid Edge assembly</b> built by COM automation, with a motion study of 3,324 interference checks</li>
+        <li><b>An interactive web guide</b> generated from the model</li>
+      </ul>
+    </div>
+    <div>
+      <h3 style="margin-top:0">What human review caught</h3>
+      <table class="t">
+        <tr><td>"What holds the hub bearings?"</td><td>Nothing did. Now a standard wheel-hub layout</td></tr>
+        <tr><td>"Review every part of the corner"</td><td>A plate at 445 MPa (bends on the first bump), an overloaded gearbox, 55 clashes</td></tr>
+        <tr><td>"Spinning will scuff the headland"</td><td>Skid steering replaced by 90° front-wheel steering</td></tr>
+        <tr><td>"The free-wheel is too complex"</td><td>Removed: brake release and chain-off towing instead</td></tr>
+      </table>
+    </div>
+  </div>
+  <p style="margin-top:22px"><b>The lesson:</b> automated checks only test what someone thought to check. Asking "what holds this?" found the faults that mattered most. <a href="https://github.com/hktousif/farm-rover/blob/main/design/HOW_IT_WAS_MADE.md">Read the full story</a></p>
+</div></section>
+
+<section id="evolution"><div class="wrap">
+  <h2>Three versions in three weeks</h2>
+  <p class="sub">Each version was driven by a calculation or review showing the last one wouldn't work in a real field.</p>
+  <div class="evo">
+    <figure><img src="img/evolution_v1.jpg" alt="V1 rover" loading="lazy"><figcaption><b>V1 · 37 → 139 kg</b>Draft physics showed a light rover couldn't pull the weeder: grip is about 0.35 × weight</figcaption></figure>
+    <figure><img src="img/evolution_v2.jpg" alt="V2 rover" loading="lazy"><figcaption><b>V2 · 330 kg</b>Modelled by hand in Blender to learn the tool; scope cut to weeding only</figcaption></figure>
+    <figure><img src="img/hero.jpg" alt="V3 rover" loading="lazy"><figcaption><b>V3 · 455 kg</b>Build-ready concept: identical corners, standard hitch, brakes, 91 checks</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="status"><div class="wrap two">
+  <div>
+    <h2>Status and open issues</h2>
+    <p><b>Concept design: nothing has been built or tested.</b> The main open questions:</p>
+    <ul class="clean">
+      <li><b>No mass margin:</b> 455 kg against a 456 kg limit for the motors on soft soil</li>
+      <li><b>Soil draft and grip are estimates</b>: a pull test in the real field comes first</li>
+      <li><b>Tyre load rating and gearbox sizes</b> to confirm with suppliers</li>
+      <li><b>Fatigue is not calculated</b>: the checks are static, with a 2.5 × bump factor</li>
+      <li><b>No software yet</b>: autonomy is the next step</li>
+    </ul>
+    <p><a href="https://github.com/hktousif/farm-rover/blob/main/design/OPEN_ISSUES.md">All open issues</a></p>
+  </div>
+  <div>
+    <h2>Get the files</h2>
+    <table class="t">
+      <tr><th>What</th><th>Format</th></tr>
+      <tr><td><a href="model/farm_rover_v3.glb">3D model, web</a></td><td>GLB, 1.6 MB</td></tr>
+      <tr><td><a href="https://github.com/hktousif/farm-rover/tree/main/model">3D model, Blender</a></td><td>.blend, 0.4 MB</td></tr>
+      <tr><td><a href="https://github.com/hktousif/farm-rover/releases">CAD assembly</a></td><td>STEP, any CAD program</td></tr>
+      <tr><td><a href="https://github.com/hktousif/farm-rover/tree/main/design">Design documents</a></td><td>Spec, checks, review, cost</td></tr>
+    </table>
+    <p class="warn" style="margin-top:16px"><b>Safety:</b> this describes a 450+ kg powered machine with steel tines. Don't build or operate it without review by a qualified engineer.</p>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  Farm Rover, a concept design by <a href="https://github.com/hktousif" target="_blank" rel="noopener">hktousif</a>, made with AI assistance.
+  Shared under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>. Provided as is, without warranty.
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Farm Rover V3 · interactive build guide</title>
+<style>.hero a{color:#9fd8b1}</style>
+<meta name="description" content="Explore a row-straddling electric farm robot part by part, and watch it assemble move by move. A concept design.">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body class="page-home">
+<header id="top">
+  <div class="brand"><a href="../" title="Project overview" style="color:inherit;text-decoration:none"><b>Farm Rover V3</b></a><span id="sub"></span></div>
+  <nav id="nav">
+    <a data-page="home" title="Start here (1)">Overview</a>
+    <a data-page="study" title="Every part: what it is, how it is made or bought, how it joins (2)">Parts</a>
+    <a data-page="build" title="Watch the rover go together, move by move (3)">Build</a>
+    <a data-page="checks" title="The design checks (4)">Checks</a>
+    <a data-page="quiz" title="Test yourself (5)">Quiz</a>
+  </nav>
+  <div id="save" hidden></div>
+</header>
+<aside id="left"></aside>
+<main id="view">
+  <canvas id="cv"></canvas>
+  <div id="sep"></div>
+  <div id="vtools">
+    <button id="bL" class="on" title="Show or hide the left panel (L)">◧</button><button id="bR" class="on" title="Show or hide the right panel (D)">◨</button>
+    <button id="bF" title="Full view: hide the panels and the title bar">⛶</button>
+    <span class="grp"><button data-m="part" title="The part on its own">Part</button><button data-m="both" class="on" title="The part and the rover">Both</button><button data-m="rover" title="The rover only">Rover</button></span>
+    <button id="bFit" title="Fit everything in view (F)">Fit</button>
+    <span class="grp"><button data-v="iso">Iso</button><button data-v="front">Front</button><button data-v="side">Side</button><button data-v="top">Top</button></span>
+    <button id="bEdges" class="on" title="Sharp edges on the part">Edges</button><button id="bGrid" class="on" title="Ground grid">Grid</button><button id="bSpin" title="Spin the part">Spin</button>
+    <select id="colorMode" title="Colour the rover by">
+      <option value="real">Real colours</option><option value="kind">Make or buy</option><option value="stage">Build stage</option>
+    </select>
+  </div>
+  <div id="lblPart" class="lbl"></div><div id="lblRover" class="lbl"></div>
+  <div id="legend"></div>
+  <div id="stepcard"></div>
+  <div id="actcard"></div>
+  <div id="player">
+    <button id="plPrevStep" title="Start of this step, or the step before (Page Up)">⏮</button>
+    <button id="plPrev" title="Previous move (←)">◀</button>
+    <button id="plPlay" class="pri" title="Play / pause (Space)">▶ Play</button>
+    <button id="plNext" title="Next move (→)">▶❙</button>
+    <button id="plNextStep" title="Next step (Page Down)">⏭</button>
+    <span class="pos" id="plPos"></span>
+    <input type="range" id="plRange" min="0" max="0" value="0" title="Every move of the build: drag to jump">
+    <select id="plSpeed" title="Speed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select>
+    <label title="The camera goes to each move"><input type="checkbox" id="plFollow" checked> camera follows</label>
+    <label title="Show the parts still to come, pale"><input type="checkbox" id="plRest"> show the rest</label>
+  </div>
+  <div id="help">drag: turn · right-drag: pan · wheel: zoom · click a part · keys 1–5: pages · L / D: panels · F: fit</div>
+</main>
+<aside id="right"></aside>
+<script src="js/data.js"></script>
+<script>
+if (!window.ROVER) {
+  document.body.innerHTML = '<div style="padding:30px;font:15px/1.6 system-ui,sans-serif;max-width:720px">' +
+    '<h2>The guide could not load its data file (js/data.js).</h2></div>';
+}
+</script>
+<script src="js/util.js"></script>
+<script src="js/state.js"></script>
+<script src="js/viewer.js"></script>
+<script src="js/assembly.js"></script>
+<script src="js/details.js"></script>
+<script src="js/pages.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

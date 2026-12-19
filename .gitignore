@@ -1,0 +1,12 @@
+# Blender backups and temp files
+*.blend1
+*.blend2
+# Large CAD exports go to GitHub Releases, not the repo
+*.stp
+*.step
+*.zip
+# OS and editor files
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
