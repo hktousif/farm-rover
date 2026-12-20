@@ -2,19 +2,19 @@
 
 > **Status: concept design.** Nothing here has been built or tested. Figures marked **est.** are engineering estimates that the staged build tests would have to confirm. See [OPEN_ISSUES.md](OPEN_ISSUES.md).
 
-![Farm Rover V3 in groundnut rows](../docs/img/hero.jpg)
+![Farm Rover V3 in crop rows](../docs/img/hero.jpg)
 
 ## What it is
 
-A 4-wheel-drive electric field rover that straddles crop rows and carries tools on a standard hitch. Its first job is weeding groundnut, 5 lines per pass. It is designed to be driven by remote control first, with the sensors, mounts and power in place for a computer to drive it later (see [IDEAS.md](IDEAS.md)).
+A 4-wheel-drive electric field rover that straddles crop rows and carries tools on a standard hitch. Its first job is weeding row crops, 5 lines per pass. It is designed to be driven by remote control first, with the sensors, mounts and power in place for a computer to drive it later (see [IDEAS.md](IDEAS.md)).
 
 ## Main figures
 
 | Item | Value |
 |---|---|
-| Size | 2.46 m long with the weeder, 1.36 m wide over the tyres at the groundnut setting, 1.25 m to the rack top (mast 1.75 m, lifts out) |
+| Size | 2.46 m long with the weeder, 1.36 m wide over the tyres at the 30 cm row setting, 1.25 m to the rack top (mast 1.75 m, lifts out) |
 | Weight | Rover about 455 kg, weeder about 37 kg (est.). That is the most the motors can use on soft soil, so no fixed ballast is added |
-| Track | Adjustable 0.90–1.50 m in 50 mm steps; 1.26 m for groundnut in 30 cm rows |
+| Track | Adjustable 0.90–1.50 m in 50 mm steps; 1.26 m for 30 cm rows |
 | Wheelbase | 1.20 m |
 | Crop clearance | 44 cm under the motors; 6.8 cm from the wheel units to the stems in 30 cm rows |
 | Tyres | 4.00-8 lug (power weeder type), about 41 cm tall |
@@ -59,7 +59,7 @@ A 4-wheel-drive electric field rover that straddles crop rows and carries tools 
 | | |
 |---|---|
 | ![Front quarter](../docs/img/front_quarter.jpg) | ![Side](../docs/img/side.jpg) |
-| Front quarter, in groundnut rows | Side view |
+| Front quarter, in crop rows | Side view |
 | ![Corner unit](../docs/img/corner_unit.jpg) | ![Section through the corner unit](../docs/img/corner_section.jpg) |
 | Corner unit: motor, gearbox and brake above the crop | Section through the axle and pinion |
 | ![Steering](../docs/img/steering.jpg) | ![Category 0 hitch](../docs/img/hitch.jpg) |

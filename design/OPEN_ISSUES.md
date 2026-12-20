@@ -11,7 +11,7 @@
 | **No mass margin.** The rover is 455 kg against a 456 kg limit | Above 456 kg the motors can no longer pull as hard as the tyres grip on soft soil. Any added weight costs pulling power | Lighter legs (folded sheet metal) or a stronger motor |
 | **Soil draft is estimated** (ASABE D497 data × 1.7 field factor) | Every motor, battery and grip figure is sized on it | A pull test with one tine and a scale in the real field |
 | **Grip is estimated** (0.35 × weight) | Sets the pull the rover can deliver | A drawbar pull test on the real soil |
-| **Groundnut plant sizes are estimates** | The 6.8 cm gap from wheel to stem depends on them | Measure plants at 20 and 40 days |
+| **Crop plant sizes are estimates** | The 6.8 cm gap from wheel to stem depends on them | Measure plants at 20 and 40 days |
 | **Will spin in wet clay** (grip margin 1.09×) | Weeding must wait 2–5 days after rain | Accepted: wet soil should not be weeded anyway |
 | **Tyre size and load rating not confirmed** | A rear wheel carries up to about 183 kg with an 80 kg tool | Confirm with a tyre dealer |
 | **Gearbox shaft and spigot sizes** taken from a drawing | The pinion sleeve and cradle plate are made to fit them | Confirm with the supplier |

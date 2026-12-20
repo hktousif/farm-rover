@@ -1,6 +1,6 @@
 # Farm Rover V3: Design checks
 
-Generated automatically from the 3D model at the groundnut track (1.26 m). The same checks also pass at the narrowest (0.90 m) and widest (1.50 m) track settings.
+Generated automatically from the 3D model at the 30 cm row track (1.26 m). The same checks also pass at the narrowest (0.90 m) and widest (1.50 m) track settings.
 
 > Concept design: these are calculations on the model, not test results. See [OPEN_ISSUES.md](OPEN_ISSUES.md).
 

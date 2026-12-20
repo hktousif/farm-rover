@@ -13,7 +13,7 @@ The rover went through three versions in about three weeks of design work. Each 
 
 ![V1 rover](../docs/img/evolution_v1.jpg)
 
-A small 4-wheel rover with a pivoting front axle, first for the gaps between maize rows and then straddling groundnut in 30 cm rows with a 3-sweep weeder. The physics review (ASABE draft data, an Indian soil-bin study, grip at about 0.35 × weight) showed it was far too light, so it gained batteries and front weight. Its row-end turn was simulated with steered front wheels:
+A small 4-wheel rover with a pivoting front axle, first for the gaps between maize rows and then straddling a crop in 30 cm rows with a 3-sweep weeder. The physics review (ASABE draft data, an Indian soil-bin study, grip at about 0.35 × weight) showed it was far too light, so it gained batteries and front weight. Its row-end turn was simulated with steered front wheels:
 
 ![V1 row-end turn](../docs/img/v1_row_end_turn.gif)
 

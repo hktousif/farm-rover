@@ -2,7 +2,7 @@
 
 **An electric, row-straddling field robot for small farms, designed with AI as a co-engineer.**
 
-![Farm Rover V3 weeding groundnut rows](docs/img/hero.jpg)
+![Farm Rover V3 weeding crop rows](docs/img/hero.jpg)
 
 **[▶ Explore it in 3D, watch it drive and assemble, part by part](https://hktousif.github.io/farm-rover/)**
 
@@ -12,11 +12,11 @@
 
 ## The problem
 
-On small farms, weeding row crops like groundnut is still done by hand or with bullocks. It is slow, it has to happen in a short window after sowing, and labour is getting harder to find. Big tractors can't help: their tyres don't fit between rows 30 cm apart. The commercial field robots that exist are mostly built for other crops, other row widths and other budgets.
+On small farms, weeding row crops is still done by hand or with bullocks. It is slow, it has to happen in a short window after sowing, and labour is getting harder to find. Big tractors can't help: their tyres don't fit between rows 30 cm apart. The commercial field robots that exist are mostly built for other crops, other row widths and other budgets.
 
 ## The idea
 
-A 455 kg battery-electric platform that **straddles the crop** with its wheels in the gaps, and carries tools on a **standard tractor hitch**. It weeds 5 groundnut rows per pass today, and is laid out from the start for a computer to drive it later.
+A 455 kg battery-electric platform that **straddles the crop** with its wheels in the gaps, and carries tools on a **standard tractor hitch**. It weeds 5 crop rows per pass today, and is laid out from the start for a computer to drive it later.
 
 | | |
 |---|---|
@@ -51,7 +51,7 @@ More: [design/IDEAS.md](design/IDEAS.md)
 | | |
 |---|---|
 | ![Front quarter](docs/img/front_quarter.jpg) | ![Corner unit](docs/img/corner_unit.jpg) |
-| In 30 cm groundnut rows | One of the 4 identical bolt-on corner units |
+| In 30 cm crop rows | One of the 4 identical bolt-on corner units |
 | ![Section through the corner](docs/img/corner_section.jpg) | ![Hitch and weeder](docs/img/hitch.jpg) |
 | Section: hub bearings, spindle and chain drive | Category 0 hitch with the 5-line weeder |
 

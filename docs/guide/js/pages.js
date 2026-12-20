@@ -42,7 +42,7 @@ const Pages = (() => {
       const pass = CHECKS.filter(c => c.result === "PASS").length;
       const todo = (ic, title, sub, btn, act) => `<div class="todo"><div class="ic">${ic}</div><div><b>${title}</b><span>${sub}</span></div><button class="btn${act === "primary" ? " pri" : ""}" data-go="${esc(btn[1])}">${esc(btn[0])}</button></div>`;
       left().innerHTML = `<div class="hero"><h2>Farm Rover V3: interactive build guide</h2>
-          <p>A battery-electric field robot that straddles crop rows, designed for weeding groundnut in 30 cm rows and laid out for self-driving later.
+          <p>A battery-electric field robot that straddles crop rows, designed for weeding crops in 30 cm rows and laid out for self-driving later.
           Turn the rover, click any part to see what it does and how it joins, and watch it go together move by move.</p>
           <p class="small"><a href="../">‹ Project overview</a> · <a href="https://github.com/hktousif/farm-rover" target="_blank" rel="noopener">GitHub repository</a></p></div>
         <div class="pad">

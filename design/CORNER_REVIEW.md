@@ -83,7 +83,7 @@ The corner unit (leg, wheel, drive and steering head) carries every load and all
 | **Pelonis AgroWheel** | A bought in-wheel drive, up to 200 Nm peak | n/a | n/a | An option for a V4 (see idea 6) |
 | **Indian**: FarmRobo iMog (90 Ah LFP, radio control), AgMove Guardian rover, Gardro (₹30,000 weed-detecting robot) | Battery rovers for spraying, intercultivation and scouting | n/a | n/a | No one sells a 30 cm-row straddle weeder at this size: the gap this design aims at |
 
-**The main design choice compared.** Most small robots put the motor in or right at the wheel, with no chain. That means fewer parts, but the motor sits low in the mud and the wheel unit gets wider. In 30 cm groundnut rows our wheel unit is 16 cm wide low down, and the motor sits 44 cm up, above the crop. For this crop, our layout is the right one.
+**The main design choice compared.** Most small robots put the motor in or right at the wheel, with no chain. That means fewer parts, but the motor sits low in the mud and the wheel unit gets wider. In 30 cm rows our wheel unit is 16 cm wide low down, and the motor sits 44 cm up, above the crop. For close rows, our layout is the right one.
 
 ## 5. Ideas, research level and beyond (best value first)
 

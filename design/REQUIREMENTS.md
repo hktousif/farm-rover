@@ -4,16 +4,16 @@ What V3 must do, with numbers. Figures marked **est.** are estimates until measu
 
 ## 1. Purpose
 
-A small electric field rover that pulls and carries tools between and over crop rows. First job: weeding groundnut. It must accept other tools later without changes to the rover. It is driven by remote control first, and by its own computer later.
+A small electric field rover that pulls and carries tools between and over crop rows. First job: weeding row crops in 30 cm rows. It must accept other tools later without changes to the rover. It is driven by remote control first, and by its own computer later.
 
 ## 2. Field and crop
 
 | Item | Requirement | Why |
 |---|---|---|
-| First crop | Groundnut, rows 30 cm apart, weeded up to day 45 | A common small-farm crop where weeding is still done by hand or by bullock |
+| First crop | A low row crop in rows 30 cm apart, weeded up to day 45 | Common on small farms, where weeding is still done by hand or by bullock |
 | Other crops | Rows from 30 to 90 cm: maize, cotton, chilli, onion, pulses | One machine for several crops: adjustable track |
 | Track (tyre centre to tyre centre) | Adjustable 0.90 to 1.50 m in 50 mm steps | Straddles several rows at once |
-| Crop under the frame | At least 55 cm clear under the frame between the wheels | Groundnut is about 22 cm tall; taller crops later |
+| Crop under the frame | At least 55 cm clear under the frame between the wheels | The first crop is about 22 cm tall; taller crops later |
 | Gap from wheel unit to stems | At least 6.5 cm each side in 30 cm rows | Wheels run in the gaps without touching plants |
 | Soil | Black clay, tilled; worked 2–5 days after rain | Typical black-soil fields in central and southern India |
 | Slope | Works on 10°; holds parked on 15° with power off | Safety on uneven land |
