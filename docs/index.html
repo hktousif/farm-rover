@@ -60,6 +60,12 @@ model-viewer{width:100%;height:560px;background:linear-gradient(#eef1ec,#dfe5dc)
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .gallery figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
 .gallery figcaption{padding:9px 12px;font-size:14px;color:var(--mute)}
+.vids{display:grid;grid-template-columns:2fr 1fr;gap:14px}
+.vids .side{display:grid;gap:14px}
+.vids figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.vids video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#dfe5dc}
+.vids figcaption{padding:9px 12px;font-size:14px;color:var(--mute)}
+.vids figcaption b{color:var(--ink)}
 table.t{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:15px}
 table.t th,table.t td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 table.t th{background:#f1f4ef;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}
@@ -86,11 +92,13 @@ footer{padding:36px 0 50px;border-top:1px solid var(--line);color:var(--mute);fo
   model-viewer{height:400px}
 }
 @media (max-width:540px){.cards,.gallery,.evo,.stages{grid-template-columns:1fr}}
+@media (max-width:860px){.vids{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <nav class="top"><div class="wrap">
   <a class="logo" href="#">Farm <span>Rover</span></a>
+  <a class="l" href="#move">See it move</a>
   <a class="l" href="#model">3D model</a>
   <a class="l" href="#ideas">What it could do</a>
   <a class="l" href="#how">How it was made</a>
@@ -139,6 +147,21 @@ footer{padding:36px 0 50px;border-top:1px solid var(--line);color:var(--mute);fo
   </div>
 </div></section>
 
+<section id="move"><div class="wrap">
+  <h2>See it move</h2>
+  <p class="sub">Renders of the current model in a groundnut field: weeding a pass, turning at the row end, and a walk-around. The weeds disappear where the tines pass.</p>
+  <div class="vids">
+    <figure><video src="media/row_end_turn.mp4" poster="media/row_end_turn.jpg" autoplay muted loop playsinline preload="metadata"></video>
+      <figcaption><b>Row-end U-turn.</b> The inner front wheel steers 88°, the outer 44°, so no wheel scuffs: the rover pivots on its inner rear wheel and drops into the next 4 rows.</figcaption></figure>
+    <div class="side">
+      <figure><video src="media/weeding_pass.mp4" poster="media/weeding_pass.jpg" autoplay muted loop playsinline preload="metadata"></video>
+        <figcaption><b>Weeding pass.</b> 5 tines work between the rows; the crop passes under the body.</figcaption></figure>
+      <figure><video src="media/walk_around.mp4" poster="media/walk_around.jpg" autoplay muted loop playsinline preload="metadata"></video>
+        <figcaption><b>Walk-around.</b> 455 kg, 4 identical corners, standard hitch.</figcaption></figure>
+    </div>
+  </div>
+</div></section>
+
 <section id="model"><div class="wrap">
   <h2>Turn it in 3D</h2>
   <p class="sub">The full rover with its weeder: 823 objects, down to the bolts, bearings, chains and welds. Drag to turn, scroll or pinch to zoom.</p>
@@ -173,7 +196,7 @@ footer{padding:36px 0 50px;border-top:1px solid var(--line);color:var(--mute);fo
       <p>Every one of the 259 part files: what it is, what it does, how it is made or bought, how it is joined, and which design checks prove it. Then watch the rover go together in 228 moves: each part flies in along its real path onto the part it joins.</p>
       <p><a class="btn pri" href="guide/">Open the build guide</a> &nbsp; <a class="btn" href="guide/#build">Jump to the animation</a></p>
     </div>
-    <img src="img/front_quarter.jpg" alt="Farm Rover V3 front quarter view on soil">
+    <img src="img/front_quarter.jpg" alt="Farm Rover V3 front quarter view in groundnut rows">
   </div>
 </div></section>
 
@@ -183,10 +206,13 @@ footer{padding:36px 0 50px;border-top:1px solid var(--line);color:var(--mute);fo
   <div class="gallery">
     <figure><img src="img/corner_unit.jpg" alt="Corner unit" loading="lazy"><figcaption>One of the 4 identical corner units</figcaption></figure>
     <figure><img src="img/corner_section.jpg" alt="Section through the hub" loading="lazy"><figcaption>Section: hub bearings, spindle, chain drive</figcaption></figure>
-    <figure><img src="img/steering.jpg" alt="Steering head" loading="lazy"><figcaption>Steering head on taper bearings</figcaption></figure>
+    <figure><img src="img/steering.jpg" alt="Front wheels steered for a U-turn" loading="lazy"><figcaption>Front wheels steered for the U-turn: 88° inner, 44° outer</figcaption></figure>
     <figure><img src="img/hitch.jpg" alt="Three-point hitch with weeder" loading="lazy"><figcaption>Category 0 hitch and 5-line weeder</figcaption></figure>
     <figure><img src="img/power_box.jpg" alt="Power box" loading="lazy"><figcaption>Battery and fan-cooled power box</figcaption></figure>
-    <figure><img src="img/top.jpg" alt="Top view" loading="lazy"><figcaption>Top view over 30 cm groundnut rows</figcaption></figure>
+    <figure><img src="img/top.jpg" alt="High view over the rows" loading="lazy"><figcaption>Over 30 cm groundnut rows: the weeded strip behind</figcaption></figure>
+    <figure><img src="img/rear.jpg" alt="Rear view with the weeder" loading="lazy"><figcaption>From behind: the weeder works 4 rows at once</figcaption></figure>
+    <figure><img src="img/weeder_tine.jpg" alt="Weeder tines in the soil" loading="lazy"><figcaption>Spring tines between the rows, close to the plants</figcaption></figure>
+    <figure><img src="img/side.jpg" alt="Side view" loading="lazy"><figcaption>Side view: 44 cm crop clearance under the body</figcaption></figure>
   </div>
 </div></section>
 

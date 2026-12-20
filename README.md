@@ -4,7 +4,9 @@
 
 ![Farm Rover V3 weeding groundnut rows](docs/img/hero.jpg)
 
-**[▶ Explore it in 3D and watch it assemble, part by part](https://hktousif.github.io/farm-rover/)**
+**[▶ Explore it in 3D, watch it drive and assemble, part by part](https://hktousif.github.io/farm-rover/)**
+
+![Row-end U-turn: the inner front wheel steers 88°, the outer 44°, and the rover pivots on its inner rear wheel into the next rows](docs/img/row_end_turn.gif)
 
 > **Status: concept design.** Fully modelled and checked on paper, **not built or tested**. See [what is still open](design/OPEN_ISSUES.md).
 
@@ -49,7 +51,7 @@ More: [design/IDEAS.md](design/IDEAS.md)
 | | |
 |---|---|
 | ![Front quarter](docs/img/front_quarter.jpg) | ![Corner unit](docs/img/corner_unit.jpg) |
-| On soil, front quarter | One of the 4 identical bolt-on corner units |
+| In 30 cm groundnut rows | One of the 4 identical bolt-on corner units |
 | ![Section through the corner](docs/img/corner_section.jpg) | ![Hitch and weeder](docs/img/hitch.jpg) |
 | Section: hub bearings, spindle and chain drive | Category 0 hitch with the 5-line weeder |
 

@@ -59,11 +59,11 @@ A 4-wheel-drive electric field rover that straddles crop rows and carries tools 
 | | |
 |---|---|
 | ![Front quarter](../docs/img/front_quarter.jpg) | ![Side](../docs/img/side.jpg) |
-| Front quarter, on soil | Side view |
+| Front quarter, in groundnut rows | Side view |
 | ![Corner unit](../docs/img/corner_unit.jpg) | ![Section through the corner unit](../docs/img/corner_section.jpg) |
 | Corner unit: motor, gearbox and brake above the crop | Section through the axle and pinion |
 | ![Steering](../docs/img/steering.jpg) | ![Category 0 hitch](../docs/img/hitch.jpg) |
-| Front steering head | Category 0 three-point hitch with the weeder |
+| Front wheels steered for the U-turn (88° and 44°) | Category 0 three-point hitch with the weeder |
 
 ## Related documents
 

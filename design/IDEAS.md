@@ -15,9 +15,9 @@ Autonomy comes in small, safe steps. The radio stays in the loop as an independe
 
 Front-wheel steering with 90° wheel angles lets a computer plan any path, including a tight U-turn straight into the next pass, without skidding the tyres across the headland crop.
 
-![Row-end U-turn on an earlier version of the rover](../docs/img/v1_row_end_turn.gif)
+![Row-end U-turn](../docs/img/row_end_turn.gif)
 
-*Simulated row-end U-turn on an earlier version: front wheels steered, every wheel driven at its own speed so no tyre slides.*
+*Rendered row-end U-turn of the current model: the inner front wheel steers 88° and the outer 44°, so the rover pivots on its inner rear wheel and no tyre slides; every wheel is driven at its own speed.*
 
 ## 2. Precision weeding
 
